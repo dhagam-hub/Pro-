@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VASU RUNS PRO++ | Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-surface-variant": "#e6beb2",
+                        "surface-container": "#201f1f",
+                        "primary-fixed-dim": "#ffb59f",
+                        "secondary-container": "#c3f400",
+                        "on-primary-fixed": "#3a0a00",
+                        "on-tertiary-container": "#002a53",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-highest": "#353534",
+                        "inverse-primary": "#ae3100",
+                        "surface-container-high": "#2a2a2a",
+                        "on-tertiary-fixed-variant": "#004785",
+                        "on-tertiary": "#00315e",
+                        "inverse-surface": "#e5e2e1",
+                        "error": "#ffb4ab",
+                        "tertiary-container": "#2692ff",
+                        "surface": "#131313",
+                        "on-tertiary-fixed": "#001c3a",
+                        "surface-bright": "#393939",
+                        "on-primary-fixed-variant": "#852400",
+                        "primary": "#ffb59f",
+                        "outline-variant": "#5c4038",
+                        "background": "#131313",
+                        "secondary-fixed-dim": "#abd600",
+                        "on-primary-container": "#531300",
+                        "tertiary": "#a5c8ff",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary": "#5e1700",
+                        "on-secondary": "#283500",
+                        "primary-container": "#ff571b",
+                        "outline": "#ac897e",
+                        "secondary-fixed": "#c3f400",
+                        "primary-fixed": "#ffdbd0",
+                        "on-background": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-secondary-fixed": "#161e00",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#d4e3ff",
+                        "tertiary-fixed-dim": "#a5c8ff",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary": "#ffffff",
+                        "surface-dim": "#131313",
+                        "on-surface": "#e5e2e1",
+                        "surface-tint": "#ffb59f",
+                        "error-container": "#93000a",
+                        "surface-variant": "#353534",
+                        "on-secondary-container": "#556d00",
+                        "on-secondary-fixed-variant": "#3c4d00"
+                    },
+                    fontFamily: {
+                        "headline": ["Lexend"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .velocity-gradient {
+            background: linear-gradient(135deg, #ffb59f 0%, #ff571b 100%);
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-white">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 h-16 bg-[#131313]/60 backdrop-blur-md z-50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="close up portrait of a fit professional runner with athletic gear and determined expression sharp focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0bDgIOpRrSX9HjOJlknkCaqMjKMJGojafVxP4w6vSKeA0T1cxO3SOVHXZEw9G1XEUIBmGkTlk66_7qJ5AwlDed-_8ycaRfHO-ZsPdQQalGfQ-c0v8FKPwGVzvD8ehoREADzaTqy2CZ61wcNP5qDbwoMz2hNBceGeA5_oYovvtT_z8E0XAgQVnBsizAMi4qAgYZiBSd1O-gBZN_CEld0zApFX7H8GEoEljN5vvWuq1VFnUNk6P2W6mEmpuHfaG2Xg5zFvl24dsvf4i"/>
+</div>
+<span class="font-['Lexend'] font-black italic tracking-tighter text-[#FC4C02] text-xl">VASU RUNS PRO++</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-white/70 hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto space-y-12">
+<!-- Hero: Kinetic Pulse Annual Stats -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h2 class="font-headline font-extrabold text-2xl tracking-tight uppercase text-on-surface">Yearly Performance</h2>
+<span class="font-label text-xs font-bold tracking-[0.2em] text-white/40 uppercase">Jan — Dec 2024</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0.5 bg-outline-variant/10 rounded-xl overflow-hidden">
+<div class="bg-surface-container-low p-8 flex flex-col justify-between group hover:bg-surface-container transition-colors duration-300">
+<span class="font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40 mb-4">Total Distance</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline text-5xl font-black text-white">1,284.5</span>
+<span class="font-headline text-lg font-bold text-primary">KM</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 flex flex-col justify-between group hover:bg-surface-container transition-colors duration-300">
+<span class="font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40 mb-4">Total Moving Time</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline text-5xl font-black text-white">112</span>
+<span class="font-headline text-lg font-bold text-primary">HRS</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 flex flex-col justify-between group hover:bg-surface-container transition-colors duration-300">
+<span class="font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40 mb-4">Avg Pace</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline text-5xl font-black text-white">4:52</span>
+<span class="font-headline text-lg font-bold text-primary">/KM</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Weekly Summary & Recent -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Weekly Chart Section -->
+<section class="lg:col-span-7 space-y-6">
+<div class="flex justify-between items-center">
+<h3 class="font-headline font-bold text-lg tracking-tight text-on-surface">Weekly Summary</h3>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-label text-[10px] font-bold text-secondary-container uppercase tracking-widest">On Track</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-8 h-64 flex items-end justify-between gap-2">
+<!-- Custom Chart Implementation -->
+<div class="flex flex-col items-center gap-4 w-full h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-sm relative group" style="height: 45%;">
+<div class="absolute inset-0 velocity-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<span class="font-label text-[10px] font-bold text-white/30">MON</span>
+</div>
+<div class="flex flex-col items-center gap-4 w-full h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-sm relative group" style="height: 70%;">
+<div class="absolute inset-0 velocity-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<span class="font-label text-[10px] font-bold text-white/30">TUE</span>
+</div>
+<div class="flex flex-col items-center gap-4 w-full h-full justify-end">
+<div class="w-full velocity-gradient rounded-t-sm" style="height: 90%;"></div>
+<span class="font-label text-[10px] font-bold text-primary">WED</span>
+</div>
+<div class="flex flex-col items-center gap-4 w-full h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-sm relative group" style="height: 20%;">
+<div class="absolute inset-0 velocity-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<span class="font-label text-[10px] font-bold text-white/30">THU</span>
+</div>
+<div class="flex flex-col items-center gap-4 w-full h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-sm relative group" style="height: 55%;">
+<div class="absolute inset-0 velocity-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<span class="font-label text-[10px] font-bold text-white/30">FRI</span>
+</div>
+<div class="flex flex-col items-center gap-4 w-full h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-sm relative group" style="height: 85%;">
+<div class="absolute inset-0 velocity-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<span class="font-label text-[10px] font-bold text-white/30">SAT</span>
+</div>
+<div class="flex flex-col items-center gap-4 w-full h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-sm relative group" style="height: 0%;"></div>
+<span class="font-label text-[10px] font-bold text-white/30">SUN</span>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="lg:col-span-5 flex flex-col gap-6">
+<h3 class="font-headline font-bold text-lg tracking-tight text-on-surface">Quick Action</h3>
+<button class="velocity-gradient w-full h-full rounded-xl p-8 flex flex-col justify-center items-center gap-4 group hover:scale-[0.98] transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-sm group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-white text-4xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+<div class="text-center">
+<span class="block font-headline font-black text-2xl text-on-primary-fixed uppercase tracking-tighter">Start Run</span>
+<span class="block font-label text-xs font-bold text-on-primary-fixed/60 uppercase tracking-widest mt-1">Ready for the pulse?</span>
+</div>
+</button>
+</section>
+</div>
+<!-- Latest Activity: Editorial Card -->
+<section class="space-y-6">
+<div class="flex justify-between items-center">
+<h3 class="font-headline font-bold text-xl tracking-tight text-on-surface">Latest Activity</h3>
+<button class="font-label text-xs font-bold text-primary uppercase tracking-widest hover:underline">View History</button>
+</div>
+<div class="bg-surface-container-low rounded-xl overflow-hidden flex flex-col md:flex-row h-auto md:h-80">
+<!-- Map Thumbnail -->
+<div class="w-full md:w-1/2 h-48 md:h-full bg-surface-container-highest relative">
+<img alt="Run Route Map" class="w-full h-full object-cover grayscale brightness-50 contrast-125" data-alt="stylized dark mode satellite map of a winding urban running route through a city park with a highlighted orange neon path" data-location="Berlin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBYNW3NK6ktt4KqJ2w5sdBxgPBG4Goo1Iwz7jt-zleHEA-Y5kwGEn4MHXRtZqC8tsxEYAOr9pwqFXXGlA79RMFbyEaa41ndEwV95c_EVFo6CQDyr0KXfsCZZpjwfyW8RErI7XNERxiMMf73hooOsry1P-ERyfXZ6cDSOpOiGRmP0nMc-yduOUiNqEwQy8HjKC0Qt6Rx8M2HVbJSXYSdI4o5KXHLoqpp_Pky-51vJ-igJGlFnx_Wxnquyv5OLZme537BrjHt1UbPUm2"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-low via-transparent to-transparent hidden md:block"></div>
+<div class="absolute bottom-6 left-6 flex flex-col">
+<span class="bg-primary-container text-white px-3 py-1 text-[10px] font-black uppercase tracking-widest rounded-sm self-start mb-2">Berlin Marathon Track</span>
+<span class="font-headline text-white/60 text-xs font-bold">Yesterday, 07:14 AM</span>
+</div>
+</div>
+<!-- Activity Stats -->
+<div class="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center space-y-8">
+<div class="grid grid-cols-2 gap-x-12 gap-y-8">
+<div>
+<span class="block font-label text-[10px] font-bold text-white/30 uppercase tracking-widest mb-1">Distance</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline text-3xl font-bold text-white">12.4</span>
+<span class="font-headline text-xs font-bold text-primary">KM</span>
+</div>
+</div>
+<div>
+<span class="block font-label text-[10px] font-bold text-white/30 uppercase tracking-widest mb-1">Avg Pace</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline text-3xl font-bold text-white">4:38</span>
+<span class="font-headline text-xs font-bold text-primary">/KM</span>
+</div>
+</div>
+<div>
+<span class="block font-label text-[10px] font-bold text-white/30 uppercase tracking-widest mb-1">Duration</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline text-3xl font-bold text-white">57:22</span>
+</div>
+</div>
+<div>
+<span class="block font-label text-[10px] font-bold text-white/30 uppercase tracking-widest mb-1">Avg HR</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline text-3xl font-bold text-white">164</span>
+<span class="font-headline text-xs font-bold text-primary">BPM</span>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-white/5 flex justify-between items-center">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-container" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-label text-xs font-medium text-white/80">Personal Best on 5K split</span>
+</div>
+<span class="material-symbols-outlined text-white/20" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center pb-safe pt-2 h-20 bg-[#131313]/60 backdrop-blur-md z-50 rounded-t-lg shadow-[0_-4px_40px_rgba(0,0,0,0.4)]">
+<a class="flex flex-col items-center justify-center text-[#FC4C02] scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="home_max" style="font-variation-settings: 'FILL' 1;">home_max</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white/90 active:bg-white/5 transition-all duration-150 scale-98" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="history">history</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white/90 active:bg-white/5 transition-all duration-150 scale-98" href="#">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="add_circle" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest mt-1">Add Run</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white/90 active:bg-white/5 transition-all duration-150 scale-98" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="insights">insights</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest mt-1">Stats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white/90 active:bg-white/5 transition-all duration-150 scale-98" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="more_horiz">more_horiz</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest mt-1">More</span>
+</a>
+</nav>
+</body></html>
